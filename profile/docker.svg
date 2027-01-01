@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="36" viewBox="0 0 99 36" role="img" aria-label="Docker">
+  <title>Docker</title>
+  <rect x=".5" y=".5" width="98" height="35" rx="9" fill="#161E30" stroke="#344057"/>
+  <g transform="translate(12 8) scale(.83333)"><path fill="#62B8FF" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></g>
+  <text x="40" y="23" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F5F7FD">Docker</text>
+</svg>

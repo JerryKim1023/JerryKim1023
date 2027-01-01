@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="36" viewBox="0 0 129 36" role="img" aria-label="Cohere STT">
+  <title>Cohere STT</title>
+  <rect x=".5" y=".5" width="128" height="35" rx="9" fill="#161E30" stroke="#344057"/>
+  <g transform="translate(12 8) scale(.83333)"><g stroke="#8DE9ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M4.5 11a7.5 7.5 0 0 0 15 0M12 19v3M9 22h6"/></g></g>
+  <text x="40" y="23" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F5F7FD">Cohere STT</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="36" viewBox="0 0 153 36" role="img" aria-label="Supertonic TTS">
+  <title>Supertonic TTS</title>
+  <rect x=".5" y=".5" width="152" height="35" rx="9" fill="#161E30" stroke="#344057"/>
+  <g transform="translate(12 8) scale(.83333)"><g stroke="#E3A3FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></g></g>
+  <text x="40" y="23" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F5F7FD">Supertonic TTS</text>
+</svg>

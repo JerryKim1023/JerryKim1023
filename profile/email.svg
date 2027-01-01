@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 64" width="336" height="64" role="img" aria-label="EMAIL · JerryKim1023@gmail.com">
+  <title>EMAIL · JerryKim1023@gmail.com</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#332235"/><stop offset="1" stop-color="#141A2A"/></linearGradient>
+    <linearGradient id="accent" x2=".7" y2="1"><stop stop-color="#FFBD96"/><stop offset="1" stop-color="#FF7D8F"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="335" height="63" rx="14" fill="url(#bg)" stroke="#354059"/>
+  <rect x="16" y="15" width="35" height="34" rx="11" fill="url(#accent)"/><g fill="none" stroke="#301C2A" stroke-width="1.8" stroke-linejoin="round"><rect x="23.8" y="25.2" width="19.5" height="13.8" rx="2.6"/><path d="m24.7 26.5 8.9 6.6 8.8-6.6"/></g>
+  <text x="65" y="24" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FF938A" letter-spacing="1.65">EMAIL</text>
+  <text x="64" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFF" letter-spacing="0">JerryKim1023@gmail.com</text>
+  
+  <path d="M306 37l10-10m-10 0h10v10" fill="none" stroke="#FF938A" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 64" width="336" height="64" role="img" aria-label="LISTEN TO MUSIC · almightylist.kr">
+  <title>LISTEN TO MUSIC · almightylist.kr</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#16333C"/><stop offset="1" stop-color="#141A2A"/></linearGradient>
+    <linearGradient id="accent" x2=".7" y2="1"><stop stop-color="#A2FBD4"/><stop offset="1" stop-color="#46E4D5"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="335" height="63" rx="14" fill="url(#bg)" stroke="#354059"/>
+  <circle cx="34" cy="32" r="17.5" fill="url(#accent)"/><path d="M30 25.8a1 1 0 0 1 1.55-.85l10 6.2a1 1 0 0 1 0 1.7l-10 6.2a1 1 0 0 1-1.55-.85Z" fill="#092533"/>
+  <text x="65" y="24" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#65F6CC" letter-spacing="1.65">LISTEN TO MUSIC</text>
+  <text x="64" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#F8FAFF" letter-spacing="0">almightylist.kr</text>
+  <g stroke="#65F6CC" stroke-linecap="round" stroke-width="2.8" opacity=".43"><path d="M220 30v4"/><path d="M225 27.5v9"/><path d="M230 25v14"/><path d="M235 29v6"/><path d="M240 23.5v17"/><path d="M245 18v28"/><path d="M250 12.5v39"/><path d="M255 21.5v21"/><path d="M260 27.5v9"/><path d="M265 20v24"/><path d="M270 24.5v15"/><path d="M275 27.5v9"/><path d="M280 23.5v17"/><path d="M285 27.5v9"/><path d="M290 29.5v5"/></g>
+  <path d="M306 37l10-10m-10 0h10v10" fill="none" stroke="#65F6CC" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>

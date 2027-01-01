@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 112" width="336" height="112" role="img" aria-label="Almightylist · Music &amp; playlists">
+  <title>Almightylist · Music &amp; playlists</title>
+  <defs>
+    <linearGradient id="back" x2="1" y2=".15"><stop stop-color="#111729"/><stop offset="1" stop-color="#174653"/></linearGradient>
+    <linearGradient id="art" x1=".2" y1="0" x2=".85" y2="1"><stop stop-color="#B3FFCA"/><stop offset="1" stop-color="#16C7CF"/></linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#63F9D6" opacity=".25"/></pattern>
+    <clipPath id="frame"><rect width="336" height="112" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="336" height="112" fill="url(#back)"/><rect x="174" width="162" height="112" fill="url(#dots)"/>
+    <g transform="translate(264 60) rotate(-18)">
+     <circle r="54" fill="#0B1629" stroke="#46C9CD" stroke-width="1.2"/>
+     <circle r="22.0" fill="none" stroke="#72DCD1" stroke-opacity=".43"/><circle r="24.9" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="27.7" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="30.6" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="33.4" fill="none" stroke="#72DCD1" stroke-opacity=".43"/><circle r="36.3" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="39.1" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="42.0" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="44.8" fill="none" stroke="#72DCD1" stroke-opacity=".43"/><circle r="47.7" fill="none" stroke="#72DCD1" stroke-opacity=".18"/><circle r="50.5" fill="none" stroke="#72DCD1" stroke-opacity=".18"/>
+     <path d="M-15-51A53 53 0 0 1 20-49L7-18A19 19 0 0 0-6-18Z M15 51A53 53 0 0 1-20 49L-7 18A19 19 0 0 0 6 18Z" fill="url(#art)" opacity=".25"/>
+     <circle r="19" fill="url(#art)"/><circle r="5" fill="#15213A" stroke="#0F3147"/>
+     <path d="M-34-40A52 52 0 0 1 26-45" fill="none" stroke="#D3FFF2" stroke-width="2"/>
+   </g>
+   <g fill="none" stroke-linecap="round"><path d="M310 17v29l-20 22" stroke="#0B1629" stroke-width="6"/><path d="M310 17v29l-20 22" stroke="#CEFAFF" stroke-width="3"/><path d="M294 63l-7 8" stroke="#6BFAD4" stroke-width="6"/></g>
+    <text x="21" y="52" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" letter-spacing="-0.55">Almightylist</text>
+    <text x="22" y="77" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500" fill="#63F9D6" letter-spacing="0.15">Music &amp; playlists</text>
+  </g>
+  <rect x=".5" y=".5" width="335" height="111" rx="16.5" stroke="#2F5965" fill="none"/>
+</svg>
