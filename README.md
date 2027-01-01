@@ -6,7 +6,18 @@
 </p>
 
 <p align="center">
-  <em>My goal is to turn nothing into something that makes life better!</em>
+  <em>“My goal is to turn nothing into something that makes life better!”</em><br>
+  (내 목표는 무에서 유를 창조해 사람들의 삶을 더 낫게 만드는 거야!)
+</p>
+
+<p align="center">
+  <em>“Time is flying never to return”</em> — Vergilius<br>
+  (한 번 지나간 시간은 돌아오지 않는다 — 베르길리우스)
+</p>
+
+<p align="center">
+  <em>“Life is too short, we need python”</em><br>
+  (인생은 너무 짧으니 파이썬이 필요해)
 </p>
 
 <p align="center">
@@ -44,21 +55,6 @@
   <img src="./profile/aws.svg" alt="AWS">
   <img src="./profile/cloudflare.svg" alt="Cloudflare">
 </p>
-
-<details>
-<summary>두고 읽는 문장</summary>
-
-<p align="center">
-  <em>“Time is flying, never to return.”</em> — Vergilius<br>
-  한 번 지나간 시간은 돌아오지 않는다.
-</p>
-
-<p align="center">
-  <em>“Life is too short. We need Python.”</em><br>
-  인생은 너무 짧으니 파이썬이 필요해.
-</p>
-
-</details>
 
 <!-- Brand glyphs from Simple Icons (CC0), https://github.com/simple-icons/simple-icons.
      Snapshot a56f8babc90e9b2b3c86197e2f3e65a9cd08f49f, OpenAI and AWS from 13.21.0. -->
