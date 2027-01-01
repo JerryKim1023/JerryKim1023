@@ -31,10 +31,14 @@
   <img src="./profile/openai.svg" alt="OpenAI API">
   <img src="./profile/claude.svg" alt="Claude API">
   <img src="./profile/gemini.svg" alt="Gemini API">
-  <img src="./profile/codex.svg" alt="Codex">
+  <img src="./profile/jev.svg" alt="JEV API">
   <br>
+  <img src="./profile/elevenlabs.svg" alt="ElevenLabs">
+  <img src="./profile/deepgram.svg" alt="Deepgram">
   <img src="./profile/stt.svg" alt="Cohere STT">
   <img src="./profile/tts.svg" alt="Supertonic TTS">
+  <br>
+  <img src="./profile/codex.svg" alt="Codex">
   <img src="./profile/mcp.svg" alt="MCP">
   <img src="./profile/hugging-face.svg" alt="Hugging Face">
 </p>
